@@ -13,10 +13,10 @@
 python venv/bin/activate
 2. pip install -r requirements.txt
 3. Создайте .env файл с параметрами подключения к базе данных:
-DB_USER=ваш_логин
-DB_PWD=ваш_пароль
-DB_HOST=localhost
-DB_PORT=5432
-DB_NAME=имя_базы
+- DB_USER=ваш_логин
+- DB_PWD=ваш_пароль
+- DB_HOST=localhost
+- DB_PORT=5432
+- DB_NAME=имя_базы
 
 ## Запусти все ячейки кода
